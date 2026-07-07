@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/*
+  Tokens de diseño del proyecto (Tailwind v4 usa @theme para extender)
+  Paleta "mission control":
+  - fondo espacio profundo (casi negro azulado)
+  - paneles azul noche
+  - acento ambar (escape de cohete) para exitos y CTA
+  - rojo señal para fallos
+*/
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-tele: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-space-950: #070b14;
+  --color-space-900: #0b1120;
+  --color-space-800: #131c30;
+  --color-space-700: #1e2a44;
+  --color-space-300: #8b9bbd;
+  --color-space-100: #e2e8f4;
+
+  --color-thrust-400: #fbbf24;
+  --color-thrust-500: #f59e0b;
+
+  --color-abort-400: #fb7185;
+  --color-abort-500: #f43f5e;
+}
+
+body {
+  background-color: var(--color-space-950);
+  color: var(--color-space-100);
+  font-family: var(--font-display);
+}
